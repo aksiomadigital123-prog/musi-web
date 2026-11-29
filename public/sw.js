@@ -1,4 +1,4 @@
-const CACHE_VERSION = "musi-jurnal-pwa-v1";
+const CACHE_VERSION = "musi-jurnal-pwa-v2";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const PAGE_CACHE = `${CACHE_VERSION}-pages`;
 
@@ -10,8 +10,8 @@ const CORE_SHELL_ASSETS = [
   "/favicon.svg",
   "/logo-icon.svg",
   "/logo-text.svg",
-  "/icons/icon-192.png",
-  "/icons/icon-512.png",
+  "/icons/pwa-favicon-192.png",
+  "/icons/pwa-favicon-512.png",
   "/mascot/happy-waving.svg",
   "/mascot/bored-coffee-break.svg",
   "/mascot/curious-reader.svg",
@@ -179,8 +179,8 @@ self.addEventListener("push", (event) => {
   const isPrayer = data.type === "prayer";
   const options = {
     body: data.body,
-    icon: data.icon || "/icons/icon-192.png",
-    badge: "/icons/icon-192.png",
+    icon: data.icon || "/icons/pwa-favicon-192.png",
+    badge: "/icons/pwa-favicon-192.png",
     data: {
       url: data.url || "/",
       type: data.type || "article",

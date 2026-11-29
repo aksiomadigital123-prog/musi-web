@@ -101,7 +101,7 @@ export async function GET(req: NextRequest) {
       title: `Waktu Sholat ${activePrayer.label} — Kairo`,
       body: `Telah masuk waktu sholat ${activePrayer.label} untuk wilayah Kairo dan sekitarnya (${activePrayer.time} CLT). Mari tunaikan panggilan sholat.`,
       url: "/",
-      icon: "/icons/icon-192.png",
+      icon: "/icons/pwa-favicon-192.png",
       tag: `musi-prayer-${activePrayer.marker}`,
       prayerKey: activePrayer.key,
     };

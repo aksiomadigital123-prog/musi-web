@@ -131,7 +131,7 @@ export function PwaManager() {
         <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-border bg-surface-muted p-1.5">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/icons/icon-192.png"
+            src="/icons/pwa-favicon-192.png"
             alt="Ikon Aplikasi Musi Jurnal"
             width={36}
             height={36}

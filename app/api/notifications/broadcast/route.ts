@@ -56,7 +56,7 @@ export async function POST(req: NextRequest) {
           ? body.excerpt.trim()
           : "Terdapat tulisan wacana atau kabar terbaru di portal Musi Jurnal.",
       url: body.url,
-      icon: "/icons/icon-192.png",
+      icon: "/icons/pwa-favicon-192.png",
       tag: body.slug ? `article-${body.slug}` : `article-${Date.now()}`,
     };
 
